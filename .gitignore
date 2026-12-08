@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+results/mockcheck.jsonl
+results/smoke.jsonl
+results/targeted_smoke.jsonl
