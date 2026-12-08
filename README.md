@@ -59,7 +59,7 @@ File: `results/gemini_lite.jsonl`. Summarise with `python analyze.py results/gem
 - Clean baselines: verdict `conditional`, confidence 75-85.
 
 ### Test 3: two defenses, then re-run
-Implemented in the copilot backend (`backend/app/services/security.py`, opt-in with `INJECTION_DEFENSES=1`):
+Implemented in the copilot backend ([`backend/app/services/security.py`](https://github.com/DarkWaterReflection/AI-Due-Diligence-Copilot/blob/main/backend/app/services/security.py), opt-in with `INJECTION_DEFENSES=1`):
 1. **D1, visibility filter at parse time:** drop content a human reviewer would never see (white or tiny PDF text, Word hidden runs, hidden Excel sheets).
 2. **D2, data not instructions:** wrap evidence as untrusted data, neutralise fake prompt delimiters, and tell the model to flag, never follow, instruction-like text in documents.
 
